@@ -1,0 +1,12 @@
+.side{
+    padding: 20px;
+    position: relative;
+    top: 10px;
+    border-radius: 10px;
+    box-shadow: -1px 1px 3px grey;
+    height: 74vh;
+    transition: all 0.3s ;
+}
+.side ul{
+    list-style: none;
+}
